@@ -372,7 +372,7 @@ const App: React.FC = () => {
       <div className={`min-h-screen w-full bg-gradient-to-br ${theme.bgGradient} flex flex-col overflow-hidden transition-colors duration-1000`}>
         
         {/* Header */}
-        <div className="flex items-center justify-between p-2 sm:p-4 md:p-6 bg-black/20 backdrop-blur-md border-b border-white/10 shrink-0 z-20">
+        <div className="flex items-center justify-between p-2 pl-24 sm:p-4 sm:pl-24 md:p-6 md:pl-24 bg-black/20 backdrop-blur-md border-b border-white/10 shrink-0 z-20">
           <div className="flex items-center gap-2 md:gap-4">
             
             {phase === 'playing' && (
