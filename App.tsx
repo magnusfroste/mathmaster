@@ -257,7 +257,7 @@ const App: React.FC = () => {
 
   if (phase === 'menu') {
     return (
-      <div className={`min-h-screen w-full bg-gradient-to-br ${theme.bgGradient} flex flex-col items-center justify-center p-4 text-white overflow-y-auto`}>
+      <div className={`min-h-screen w-full bg-gradient-to-br ${theme.bgGradient} flex flex-col items-center justify-center px-4 pt-24 pb-4 text-white overflow-y-auto`}>
         <div className="max-w-4xl w-full text-center space-y-4 md:space-y-8 animate-float py-8">
           <div className="flex flex-col items-center">
             <h1 className="text-4xl sm:text-5xl md:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 drop-shadow-2xl">
