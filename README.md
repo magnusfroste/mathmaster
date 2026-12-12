@@ -1,13 +1,20 @@
 # MatteMästaren
 
-Räkneträning med dra och släpp för låg- och mellanstadiet. Barnet drar svarskorten till rätt tal
-innan tiden tar slut – multiplikation som standard, men också andra räknesätt.
-
-**Spela:** https://mathmaster.skolappar.org · En del av [Skolappar](https://www.skolappar.org) – pedagogiska appar av föräldrar · öppen källkod (MIT)
+Träna multiplikation med dra-och-släpp: fyra lägen och ökande svårighet, i din egen takt.
 
 ![MatteMästaren](public/kort.png)
 
-Började som ett Google AI Studio-projekt och körs nu fristående.
+**Spela:** https://mathmaster.skolappar.org · **På Skolappar:** [skolappar.org/app/mathmaster](https://www.skolappar.org/app/mathmaster) · öppen källkod (MIT)
+
+## Läroplanen
+
+MatteMästaren följer Lgr22 och tränar det här centrala innehållet:
+
+- **Matematik, åk 1–3 – Taluppfattning och tals användning:** De fyra räknesättens egenskaper och samband samt användning i olika situationer. (MA.1-3.1.6)
+
+## Om Skolappar
+
+MatteMästaren är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. MatteMästaren körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Vad du kan göra
 
@@ -60,35 +67,12 @@ components/Confetti.tsx      konfetti
 deploy/nginx.conf            nginx-konfiguration
 ```
 
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
 ## Licens
 
-MIT – se [LICENSE](LICENSE).
-
-## Play it
-
-**https://mathmaster.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/d4229e0b-f045-46b4-93e6-41e1e31ec5b7
-
-> Träna multiplikation med dra-och-släpp: fyra lägen och ökande svårighet, i din egen takt.
-
-## About Skolappar
-
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
